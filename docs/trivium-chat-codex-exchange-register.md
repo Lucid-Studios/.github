@@ -7,7 +7,7 @@ Posture: exchange register, not archive disclosure
 
 ## Purpose
 
-Use this single register as the primary exchange medium between Chat framing and Codex implementation work for the current Trivium / Sanctuary construction lane.
+This register preserves the June 2026 terminology review. Its decisions apply to the questions recorded here. For current software, use [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary). Trivium Forum belongs to Sanctuary's GoA tooling. This record provides no separate service or installation instructions.
 
 The register carries a bounded question:
 

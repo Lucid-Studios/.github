@@ -39,10 +39,17 @@ See [Research Posture](https://github.com/Lucid-Studios/.github/blob/main/docs/R
 for the public boundary between AI research support, digital-cognitive hazard
 awareness, and authority claims Lucid repositories do not make by default.
 
-## Featured Repositories
+## Choose a starting point
 
-- [Holographic-Image-Tool](https://github.com/Lucid-Studios/Holographic-Image-Tool)
-- [Oan-Tech-Stack](https://github.com/Lucid-Studios/Oan-Tech-Stack)
+| I want to | Repository | What to expect |
+| --- | --- | --- |
+| Run a local check | [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary) | A .NET developer preview. Try the terminal demo before adding a plugin. |
+| Inspect an image artifact | [Holographic Image Tool](https://github.com/Lucid-Studios/Holographic-Image-Tool) | Windows tools for creating and validating HOPNG artifacts. |
+| Reproduce a bounded experiment | [Project Bicycle](https://github.com/Lucid-Studios/Project-Bicycle) | The frozen 0.10.0 research package. |
+| Study isolation and recovery | [Obsidian](https://github.com/Lucid-Studios/Obsidian) | Design notes and experimental results. No public installer. |
+| Trace earlier research | [Codex Mirror](https://github.com/Lucid-Studios/Codex-Mirror) | Historical material. Check the maintained project for current instructions. |
+
+Use each project's README for prerequisites. For reproducible work, record the revision you tested. A proposal in a pull request may differ from the default branch and from the most recent downloadable package.
 
 ## Working With Lucid Studios Repositories
 

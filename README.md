@@ -1,5 +1,7 @@
 # Lucid Studios `.github`
 
+Looking for software? The [organization profile](profile/README.md#choose-a-starting-point) separates downloadable tools, experiments and historical research. This repository maintains shared contributor guidance. Open product reports in the relevant project.
+
 This is the Lucid Studios organization `.github` repository.
 
 It serves four roles:
