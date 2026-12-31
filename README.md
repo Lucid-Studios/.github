@@ -1,5 +1,7 @@
 # Lucid Studios `.github`
 
+Looking for software? The [organization profile](profile/README.md#choose-a-starting-point) separates downloadable tools, experiments and historical research. This repository maintains shared contributor guidance. Open product reports in the relevant project.
+
 This is the Lucid Studios organization `.github` repository.
 
 It serves four roles:
@@ -42,3 +44,8 @@ public-service, or model-safety certification by default.
 ## Scope
 
 This repository is not the place for product implementation issues, roadmap work, or project-specific support requests unless the request is about shared org governance, templates, or workflows.
+
+
+## Software release policy
+
+Lucid Studios publishes its software under the [MIT License](LICENSE). Separately licensed material retains its own notices.
