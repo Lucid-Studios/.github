@@ -43,7 +43,7 @@ awareness, and authority claims Lucid repositories do not make by default.
 
 | I want to | Repository | What to expect |
 | --- | --- | --- |
-| Run a local check | [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary) | A .NET developer preview. Try the terminal demo before adding a plugin. |
+| Run a local check | [Project Sanctuary](https://github.com/Lucid-Studios/Project-Sanctuary) | [Industrial Public Alpha 1](https://github.com/Lucid-Studios/Project-Sanctuary/releases/tag/v0.2.0-alpha.1) ships a .NET 8 CLI. The local plugin is separate. |
 | Inspect an image artifact | [Holographic Image Tool](https://github.com/Lucid-Studios/Holographic-Image-Tool) | Windows tools for creating and validating HOPNG artifacts. |
 | Reproduce a bounded experiment | [Project Bicycle](https://github.com/Lucid-Studios/Project-Bicycle) | The frozen 0.10.0 research package. |
 | Study isolation and recovery | [Obsidian](https://github.com/Lucid-Studios/Obsidian) | Design notes and experimental results. No public installer. |
